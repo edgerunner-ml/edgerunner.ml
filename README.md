@@ -8,14 +8,7 @@
 
 <br/>
 
-<div align="center">
-
-[![Portfólio](https://img.shields.io/badge/Portfólio-eduardoaraujo.me-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white)](https://eduardoaraujo.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eduardo_Araujo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardoaraujods/)
-[![Instagram](https://img.shields.io/badge/Instagram-@edgerunner.ai-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/edgerunner.ai/)
-[![Email](https://img.shields.io/badge/Email-eduardo@eduardoaraujo.me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eduardo@eduardoaraujo.me)
-
-</div>
+<p align="center"><a href="https://eduardoaraujo.me"><img src="https://img.shields.io/badge/Portfólio-eduardoaraujo.me-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a> <a href="https://www.linkedin.com/in/eduardoaraujods/"><img src="https://img.shields.io/badge/LinkedIn-Eduardo_Araujo-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="https://www.instagram.com/edgerunner.ai/"><img src="https://img.shields.io/badge/Instagram-@edgerunner.ai-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a> <a href="mailto:eduardo@eduardoaraujo.me"><img src="https://img.shields.io/badge/Email-eduardo@eduardoaraujo.me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a></p>
 
 ---
 
